@@ -24,7 +24,9 @@ Whether it's classifying legal documents with NLP, building a full-stack trackin
 - 🛠️ Comfortable across the stack — from Python models to web frontends and SQL/NoSQL databases
 - 🌱 Currently sharpening my skills in deep learning and real-world ML projects
 - 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/vidya-madineni/) or [email](mailto:2200032484cseh@gmail.com)
-- 💼 Open to **AI/ML Engineer · Data Science · Software Development** internships and roles
+- 💼 Open to **AI/ML Engineer · Data Science · Software Development** internships and Job roles
+  📍 India · Open to Relocate
+
 
 ---
 
