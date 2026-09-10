@@ -15,7 +15,7 @@
 
 ## Who am I?
 
-I'm a Computer Science student specializing in **Artificial Intelligence**, and I love turning messy data and vague problems into things that actually work.
+I'm an AI & Machine Learning Engineer and Aspiring Data Analyst, I love turning messy data and vague problems into things that actually work.
 
 Whether it's classifying legal documents with NLP, building a full-stack tracking system end to end, or learning a new ML technique over the weekend — I'm happiest when I'm building.
 
@@ -25,7 +25,7 @@ Whether it's classifying legal documents with NLP, building a full-stack trackin
 - 🌱 Currently sharpening my skills in deep learning and real-world ML projects
 - 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/vidya-madineni/) or [email](mailto:2200032484cseh@gmail.com)
 - 💼 Open to **AI/ML Engineer · Data Science · Software Development** internships and Job roles
-  📍 India · Open to Relocate
+- 📍 India · Open to Relocate
 
 
 ---
@@ -40,7 +40,7 @@ Whether it's classifying legal documents with NLP, building a full-stack trackin
 | Multicloud Network Associate | ✅ Aug 2024 |
 | Oracle Certified Professional | ✅ Jul 2024 |
 | Automation Anywhere Certified Essentials — RPA Professional | ✅ May 2024 |
-| Ethical Hacking Essentials | ✅ Aug 2023 |
+
 
 ---
 
