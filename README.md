@@ -6,8 +6,8 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com/?lines=AI+%2F+ML+Engineer+in+the+making;Python+%7C+NLP+%7C+Machine+Learning;Building+intelligent+%26+full-stack+apps;CS+Student+%40+KL+University&font=Fira+Code&center=true&width=580&height=55&color=7C3AED&vCenter=true&size=18&pause=1200)](https://github.com/VidhyaMadineni)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vidya-madineni/)
-[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:2200032484cseh@gmail.com)
-[![Location](https://img.shields.io/badge/Vijayawada%2C%20India-4285F4?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
+[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vidhyamadinenis@gmail.com)
+[![Location](https://img.shields.io/badge/Hyderabad%2C%20India-4285F4?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
 
 </div>
 
@@ -58,7 +58,6 @@ Whether it's classifying legal documents with NLP, building a full-stack trackin
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![NLTK](https://img.shields.io/badge/NLP-3776AB?style=flat-square&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
