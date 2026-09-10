@@ -22,7 +22,7 @@ Whether it's classifying legal documents with NLP, building a full-stack trackin
 - 🎓 B.Tech in Computer Science (AI specialization), **KL University, Vijayawada**
 - 🤖 Focused on **Machine Learning & NLP** — turning text and data into useful predictions
 - 🛠️ Comfortable across the stack — from Python models to web frontends and SQL/NoSQL databases
-- 🌱 Currently sharpening my skills in deep learning and real-world ML projects
+- 🤖 Led 6+ hands-on workshops on Machine Learning and Data Science for 100+ students as Technical Director of my university's Data Science Club across 3 academic       years.
 - 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/vidya-madineni/) or [email](mailto:2200032484cseh@gmail.com)
 - 💼 Open to **AI/ML Engineer · Data Science · Software Development** internships and Job roles
 - 📍 India · Open to Relocate
